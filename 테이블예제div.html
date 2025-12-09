@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .container{
+      width: 700px;
+      margin:auto ;
+    }
+
+    .btn-div{
+      text-align: center;
+      margin: 20px;
+    }
+
+    table{
+      border: 1px solid black;
+      border-collapse: collapse;
+      width: 100%;
+    }
+    tr{
+      border: 1px solid black;
+    }
+    td{
+      border: 1px solid black;
+    }
+
+    .title-td{
+      text-align: center;
+      background-color: aqua;
+    }
+
+    .red{
+      color: red;
+      font-size: 10px;
+    }
+  </style>
+</head>
+<body>
+    <div class="container">
+    <div class="table-div">
+     <table>
+        <tr>
+          <td colspan="2" class="title-td">
+           <span>
+            <span class="red"><i>(*필수입력)</i></span>회원 기본 정보</span>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span>
+              <span class="red">*</span>아이디:</span>
+          </td>
+          <td>
+            <input type="text" placeholder="4~12글자">
+            <button type="button">아이디 검사</button>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <span>
+              <span class="red">*</span>비밀번호:</span>
+          </td>
+          <td>
+            <input type="text">
+            <span>4~12글자</span>
+          </td>
+        </tr>
+     </table> 
+    </div>
+    <div class="btn-div">
+     <input type="button" value="회원 가입"> 
+     <input type="button" value="다시 입력"> 
+    </div>
+    <div> 
+
+  </div>
+</body>
+</html>
